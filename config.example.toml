@@ -1,0 +1,33 @@
+# QQ Chat History Viewer 配置模板
+# 方式一（推荐）：直接启动服务，在网页端的「数据源与导入」界面可视化选择目录并自动保存为 config.local.toml
+# 方式二：复制本文件为 config.local.toml 后手动填写路径（相对路径以项目根目录为基准）
+
+# 【必填】已解密的 QQNT 明文数据库目录（需包含 nt_msg.db，可选含 profile_info.db / group_info.db / emoji.db）
+db_path = ""
+
+# 【必填/可自动探测】Tealina28/QQNT_Export 仓库根目录（留空将自动探测 ./vendor/QQNT_Export、./QQNT_Export、../QQNT_Export）
+qqnt_export_path = ""
+
+# 【可选】QQ 聊天图片缓存目录（包含 chatraw / chatimg / chatthumb 子目录）
+pic_path = ""
+
+# 【可选】备用提取图片目录（例如导出的扁平 QQImages 目录）
+fallback_pic_path = ""
+
+# 【可选】QQ 语音 PTT 目录（支持 MobileQQ/<你的QQ号>/ptt 或 nt_data/Ptt）
+ptt_path = ""
+
+# 【可选】QQ 短视频缓存目录（例如 MobileQQ/shortvideo）
+video_path = ""
+
+# 【可选】QQ 接收文件目录（例如 Tencent/QQfile_recv）
+file_path = ""
+
+# 【可选】本地头像缓存目录（支持 MobileQQ/head 或 nt_data/avatar）
+avatar_path = ""
+
+# 生成的索引库与语音转码缓存存放目录（也可通过环境变量 QQ_VIEWER_DATA_DIR 覆盖）
+data_dir = "./data"
+
+# 跨设备数据线（我的电脑/手机）本机设备标识：pc / phone / pad
+dataline_owner = "pc"

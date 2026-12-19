@@ -1,0 +1,27 @@
+# Local data & index (never commit personal chat records!)
+data/
+vendor/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+config.local.toml
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

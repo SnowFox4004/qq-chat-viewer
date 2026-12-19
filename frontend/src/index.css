@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --qq-bg: #f2f3f5;
+  --qq-sidebar: #f7f8fa;
+  --qq-surface: #ffffff;
+  --qq-surface-hover: #eef0f4;
+  --qq-surface-active: #e6f2ff;
+  --qq-border: #e5e7eb;
+  --qq-text: #1c1d21;
+  --qq-text-secondary: #6b7280;
+  --qq-text-muted: #9ca3af;
+  --qq-accent: #0099ff;
+  --qq-accent-hover: #0085e0;
+  --qq-bubble-self: #0099ff;
+  --qq-bubble-self-text: #ffffff;
+  --qq-bubble-other: #ffffff;
+  --qq-bubble-other-text: #1c1d21;
+  --qq-chat-bg: #f2f3f5;
+  --qq-notice-bg: rgba(0, 0, 0, 0.05);
+  --qq-missing-bg: #f8f9fb;
+  --qq-missing-border: #d1d5db;
+}
+
+.dark {
+  --qq-bg: #111214;
+  --qq-sidebar: #18191c;
+  --qq-surface: #1e1f22;
+  --qq-surface-hover: #27292d;
+  --qq-surface-active: #1a2d40;
+  --qq-border: #2c2e33;
+  --qq-text: #f3f4f6;
+  --qq-text-secondary: #a1a1aa;
+  --qq-text-muted: #71717a;
+  --qq-accent: #189dff;
+  --qq-accent-hover: #38adff;
+  --qq-bubble-self: #0077cc;
+  --qq-bubble-self-text: #ffffff;
+  --qq-bubble-other: #26272b;
+  --qq-bubble-other-text: #f3f4f6;
+  --qq-chat-bg: #141518;
+  --qq-notice-bg: rgba(255, 255, 255, 0.08);
+  --qq-missing-bg: #1f2024;
+  --qq-missing-border: #3f3f46;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  font-family: "Microsoft YaHei UI", "PingFang SC", "Hiragino Sans GB", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--qq-bg);
+  color: var(--qq-text);
+}
+
+/* Refined scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 128, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 128, 128, 0.5);
+}
+
+@keyframes quoteFlash {
+  0% {
+    background-color: rgba(0, 153, 255, 0.28);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+.flash-highlight {
+  animation: quoteFlash 1.8s ease-out;
+  border-radius: 12px;
+}
